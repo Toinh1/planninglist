@@ -1497,6 +1497,11 @@ h3 {
     mask-image: linear-gradient(to top, transparent 0%, #000 40%);
   }
 
+  /* Narrow screens crop the photo's sides; keep the doctor (right edge) in frame. */
+  .hero-photo img {
+    object-position: 90% 30%;
+  }
+
   .hero-content {
     margin-top: -22svh;
     padding-block: 0 72px;
